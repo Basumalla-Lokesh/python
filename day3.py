@@ -2,6 +2,7 @@
 
 
 #literals --> these are the constants assigned to a variables
+ and literals are fixed constant values written directly inthe code
 
 name = "lokesh"
 age = 25
@@ -13,7 +14,7 @@ print(type(validation))
 #punctuators --> they help us in storing the data -->[],()'{}
 #[] --> Lists, () --> tuples, {} --> dictionaries and sets
 
-#Operators --> Operators perform operations over operands
+#Operators --> Operators are symbols that perform operations on operands
 # +, -, *, /, **, % (modules), //
 """
 price = 1250
@@ -28,13 +29,13 @@ print(new_bill)
 #(Mapping)
 #python by befault allows type (implicit)
 
-#Numeric --> int,float,comples
+#Numeric --> int,float,comples,  #Numeric -->numeric means it related to numbers.
 #integer --> fixed quatities 0-9 --> base10
 age = 25
 print(age)
 print(type(age))  
       
-#float --> discount,prices,temperature,pressure,humidity...
+#float --> discount,prices,temperature,pressure,humidity... -->float means numbers wih a decimal points is called float.
 discount = 0.5
 temperature = 33.5
 pressure = 1.56
@@ -42,7 +43,8 @@ rainfall = 12.5
 print(rainfall)
 print(type(rainfall))
 
-#complex --> real and imaginary
+#complex --> real and imaginary  -->complex means number with a real part and an imaginary party.
+example-->3 is real and 4j is imaginary part
 i4 = 23
 data = 2+4
 print(data)
@@ -56,7 +58,7 @@ valid = True
 print(valid)
 print(type(valid))
 
-#Typecasting --> converting one type another type
+#Typecasting --> converting one datatype to another datatype
 #int --> float,complex,bool
 #every built-in datatype is a built-in function...
 age = 25
