@@ -1,4 +1,4 @@
-print("welcome to day1 of my python journey")
+  print("welcome to day1 of my python journey")
 
 POP --> procedure Oriented Programming.
 it focus on functions and procedures
