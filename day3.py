@@ -72,6 +72,7 @@ print(d)
 e = bool(age) #bool(anything) --> True,bool(noting) -->False
 print(e)
 print(type(e))
-
+   
       
       
+     
