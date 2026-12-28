@@ -1,7 +1,7 @@
 # LITERALS, PUNCTUATORS, OPERATORS
 
 
-#literals --> these are the constants assigned to a variables
+#LITERALS --> these are the constants assigned to a variables
  and literals are fixed constant values written directly inthe code
 
 name = "lokesh"
@@ -11,7 +11,7 @@ validation = True
 print(type(percentage)) #returns the object of an object
 print(type(validation))
 
-#punctuators --> they help us in storing the data -->[],()'{}
+#PUNCTUATORS --> they help us in storing the data -->[],()'{}
 #[] --> Lists, () --> tuples, {} --> dictionaries and sets
 
 #Operators --> Operators are symbols that perform operations on operands
@@ -29,7 +29,7 @@ print(new_bill)
 #(Mapping)
 #python by befault allows type (implicit)
 
-#Numeric --> int,float,comples,  #Numeric -->numeric means it related to numbers.
+#NUMERIC --> int,float,comples,  #Numeric -->numeric means it related to numbers.
 #integer --> fixed quatities 0-9 --> base10
 age = 25
 print(age)
