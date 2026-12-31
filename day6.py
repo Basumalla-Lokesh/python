@@ -1,4 +1,4 @@
-#Sets,Frozensets and mapping (Dictionaries)
+#Sets,Frozensets and Mapping (Dictionaries)
 
 #Sets -->A Set is a Unique collection of similar or disimilar elements
 #We use seet() to create a set..When we start inserting the elements -->{}
