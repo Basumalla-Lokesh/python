@@ -8,3 +8,5 @@ Data and functions are separate.
 OOP --> Object oriented programming.
 it focus on objects
 in OOP --> we combine data and functions together into one object.
+
+[]--> lists, ()--> tuples, ""--> strings
