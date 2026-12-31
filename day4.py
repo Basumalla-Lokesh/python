@@ -1,4 +1,4 @@
-#float into - int,complex,bool
+#float Into - int,complex,bool
 
 height = 72.50
 a = int(height)
